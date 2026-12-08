@@ -9,12 +9,12 @@
         "sign-wrapped-personal-sign": "node dist/sign-wrapped-personal-sign.js"
     },
     "dependencies": {
-        "viem": "2.23.15"
+        "viem": "2.58.10"
     },
     "devDependencies": {
         "typescript": "^5.3.3",
         "ts-node": "^10.9.2",
         "@types/node": "^20.11.24",
-        "esbuild": "^0.21.3"
+        "esbuild": "^0.28.1"
     }
 }
